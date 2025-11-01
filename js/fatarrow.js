@@ -48,7 +48,8 @@ let z2 =[...z,"is"]
 var paragraph = '';
 for(var i=0; i<z2.length; i++){
     console.log(z2[i]);
-    paragraph = paragraph + z2[i]+' ';
+   // paragraph = paragraph + z2[i]+' '; //not optimized  
+    paragraph += z2[i]+' ';  //optimized
 
 }
 console.log(paragraph)
